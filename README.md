@@ -1,7 +1,7 @@
 # Security Research Contributions
 
 [![Research](https://img.shields.io/badge/Focus-Security%20Research-red)](.)
-[![CVEs](https://img.shields.io/badge/CVEs-8-orange)](.)
+[![CVEs](https://img.shields.io/badge/CVEs-10-orange)](.)
 [![Publications](https://img.shields.io/badge/Publications-2-blue)](.)
 
 Welcome to my security research repository. This repository serves as a centralized collection of my public security research contributions, including vulnerability disclosures and published papers.
@@ -16,6 +16,13 @@ Welcome to my security research repository. This repository serves as a centrali
 ---
 
 ## 🔒 CVE Disclosures
+
+### 2026
+
+| CVE ID | Title | Severity | Vendor | Product | Status |
+|--------|-------|----------|--------|---------|--------|
+| [CVE-2026-125690](https://nvd.nist.gov/vuln/detail/CVE-2026-125690) | TeamViewer Remote, Tensor & ONE Clients Unauthenticated Remote Code Execution (Vulnerability Chain) | Critical (10.0) | TeamViewer | Remote, Tensor & ONE Clients | Published |
+| [CVE-2026-20959](https://nvd.nist.gov/vuln/detail/CVE-2026-20959) | Microsoft Office SharePoint Spoofing Vulnerability (XSS) | Medium (5.4) | Microsoft | SharePoint Server | Published |
 
 ### 2024
 
@@ -38,10 +45,10 @@ Welcome to my security research repository. This repository serves as a centrali
 ### CVE Statistics
 
 ```
-Total CVEs: 8
-├── Critical: 0
+Total CVEs: 10
+├── Critical: 1
 ├── High: 6
-└── Medium: 2
+└── Medium: 3
 ```
 
 ---
@@ -77,6 +84,7 @@ Total CVEs: 8
 
 - **LinkedIn:** [Profile](https://www.linkedin.com/in/martin-wrona-7746122b8/)
 - **Bugcrowd:** [Profile](https://bugcrowd.com/h/martin_jw)
+- **YesWeHack:** [Profile](https://yeswehack.com/hunters/martin-jw1337)
 - **Google:** [Profile](https://bughunters.google.com/profile/dc251567-d622-4f8b-9042-590276f19a29)
 
 ---
@@ -95,7 +103,7 @@ The research and content in this repository are shared for educational and infor
 
 <div align="center">
 
-**Last Updated:** November 2025
+**Last Updated:** December 2026
 
 *I fix things by breaking them first.*
 
